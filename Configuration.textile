@@ -25,9 +25,9 @@ Connections is an associative array of connection_name : connection_settings key
 connection_settings:
 
 * Required:
-       * nick: the name of the bot.
-       * server: the hostname of the irc server.
-       * channels: channels to join. A list of strings. Can be []
+    * nick: the name of the bot.
+    * server: the hostname of the irc server.
+    * channels: channels to join. A list of strings. Can be []
 * Optional:
        * port: defaults to 6667. The port to connect to.
        * user: defaults to "skybot". (user@netmask)
