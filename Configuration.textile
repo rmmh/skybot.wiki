@@ -28,7 +28,7 @@ connection_settings:
     * nick: the name of the bot.
     * server: the hostname of the irc server.
     * channels: channels to join. A list of strings. Can be []
-*Optional:
+* Optional:
     * port: defaults to 6667. The port to connect to.
     * user: defaults to "skybot". (user@netmask)
     * realname: defaults to "Skybot - Python bot - http://bitbucket.org/Scaevolus/skybot" (Shown in whois)
