@@ -1,6 +1,6 @@
 h1. Goals
 
-* simplicity¬
+* simplicity
 * little boilerplate
 * minimal magic
 * power
