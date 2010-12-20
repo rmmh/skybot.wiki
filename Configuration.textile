@@ -25,19 +25,19 @@ Connections is an associative array of connection_name : connection_settings key
 connection_settings:
 
 * Required:
-    * nick: the name of the bot.
-    * server: the hostname of the irc server.
-    * channels: channels to join. A list of strings. Can be []
+       * nick: the name of the bot.
+       * server: the hostname of the irc server.
+       * channels: channels to join. A list of strings. Can be []
 * Optional:
-    * port: defaults to 6667. The port to connect to.
-    * user: defaults to "skybot". (user@netmask)
-    * realname: defaults to "Skybot - Python bot - http://bitbucket.org/Scaevolus/skybot" (Shown in whois)
-    * server_password: the server password. Omit if not needed.
-    * nickserv_password: defaults to "" (no login is performed)
-    * nickserv_name: defaults to "nickserv" (standard on most networks)
-    * nickserv_command: defaults to "IDENTIFY %s" (interpolated with password)
-    * ssl: defaults to false. Set to true to connect to the server using SSL
-    * ignore_cert: defaults to true. Set to false to validate the certificate that the remote host uses for the SSL connection.
+       * port: defaults to 6667. The port to connect to.
+       * user: defaults to "skybot". (user@netmask)
+       * realname: defaults to "Skybot - Python bot - http://bitbucket.org/Scaevolus/skybot" (Shown in whois)
+       * server_password: the server password. Omit if not needed.
+       * nickserv_password: defaults to "" (no login is performed)
+       * nickserv_name: defaults to "nickserv" (standard on most networks)
+       * nickserv_command: defaults to "IDENTIFY %s" (interpolated with password)
+       * ssl: defaults to false. Set to true to connect to the server using SSL
+       * ignore_cert: defaults to true. Set to false to validate the certificate that the remote host uses for the SSL connection.
 
 h2. Examples
 
