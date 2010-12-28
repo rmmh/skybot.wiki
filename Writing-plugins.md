@@ -19,9 +19,9 @@ usage:
 
 ## Explanation
 
-This defines a command that replies with twice its input. It can be invoked by saying phrases in a channel the bot is in, notably "!echo", ".echo", "skybot: echo", "skybot, echo".
+This defines a command that replies with twice its input. It can be invoked by saying phrases in a channel the bot is in, notably ".echo", "skybot: echo", and "skybot, echo".
 
-Skybot continually scans the plugins directory for Python files. When it finds a new or changed .py file, it runs it and examines each function to see whether it is a plugin.
+Skybot continually scans the plugins directory for new or changed .py files. When it finds one, it runs it and examines each function to see whether it is a plugin.
 
 The decorators found in util/hook.py mark functions as plugins of various types. hook.command marks a function as a command, with the command name defaulting to the function name.
 
