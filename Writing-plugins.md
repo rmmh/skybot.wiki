@@ -27,4 +27,10 @@ The decorators found in util/hook.py mark functions as plugins of various types.
 
 ## Plugin Types
 
-There are three types of plugins: commands, regexes, and events. Commands and regexes both only activate on PRIVMSGs (normal lines of chat).
+There are four types of plugins: commands, regexes, events, and sieves. 
+
+Commands and regexes activate on normal lines of chat (PRIVMSGs).
+
+Events activate on IRC commands (PRIVMSG, KICK, INVITE, ...).
+
+Sieves can prevent commands, regexes, and events from running. Commands could be tagged as admin-only, and then a sieve would verify that the user invoking the command has the necessary privileges.
