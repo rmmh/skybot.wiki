@@ -13,9 +13,8 @@ def echo(inp):
 ```
 usage:
 
-`<Scaevolus> .echo hots` 
-
-`<skybot> Scaevolus: hotshots`
+    <Scaevolus> .echo hots
+    <skybot> Scaevolus: hotshots
 
 ## Explanation
 
