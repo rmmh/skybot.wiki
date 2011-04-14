@@ -14,7 +14,7 @@ def echo(inp):
 usage:
 
     <rmmh> .echo hots
-    <skybot> Scaevolus: hotshots
+     <skybot> Scaevolus: hotshots
 
 ## Explanation
 
