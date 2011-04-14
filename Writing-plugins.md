@@ -12,8 +12,7 @@ def echo(inp):
     return inp + inp
 ```
 usage:
-
-    <Scaevolus> .echo hots
+    <rmmh> .echo hots
     <skybot> Scaevolus: hotshots
 
 ## Explanation
