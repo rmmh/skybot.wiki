@@ -1,5 +1,6 @@
 # Skybot documentation #
 
+THIS IS THE HACK@UCF FORK OF SKYBOT
 
 Skybot is a python IRC bot.
 
