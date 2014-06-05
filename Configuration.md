@@ -113,3 +113,20 @@ Automatic identification is possible.
   }
 }
 ```
+
+Joining password-protected channels is possible.
+* "#channel password" for each password protected channel.
+
+```json
+{
+  "connections":
+  {
+    "poker irc":
+    {
+      "server": "irc.poker.example.com",
+      "nick": "pokerbot",
+      "channels": ["#poker", "#highstakespoker royalflush"]
+    }
+  }
+}
+```
