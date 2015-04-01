@@ -155,3 +155,18 @@ Some plugins require registration of API keys.  These are placed in the top leve
   },
 }
 ```
+
+## ACLs ##
+
+Access control lists can block plugins from firing under certain circumstances. A top-level configuration key "acl" can restrict usage for different scopes-- either by plugin name ("python"), channel name ("#cobol") or network name ("irc.synirc.net"). Channels can opt in or out using `allow-except`/`deny-except`, functions can be restricted with `whitelist`/`blacklist`, and users can be blocked with `blocklist-nicks`. See [`plugins/sieve.py`](https://github.com/rmmh/skybot/blob/master/plugins/sieve.py) for the implementation.
+
+```
+"acls": {
+  "urban": {"allow-except": ["##hatesfun"]}, 
+  "urlinput": {"deny-except": ["#cobol"]},
+  "irc.officialpythonbusinessonly.org": {"whitelist": ["python"]},
+  "google": {"deny-except": ["#cobol"]},
+  "python": {"blacklist-nicks": ["abuser"]},
+  "#cobol": {"blacklist-nicks": ["botname1", "botname2"]}
+}
+```
