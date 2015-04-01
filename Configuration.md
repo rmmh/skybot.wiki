@@ -130,3 +130,28 @@ Joining password-protected channels is possible.
   }
 }
 ```
+
+## API Keys ##
+
+Some plugins require registration of API keys.  These are placed in the top level key "api_keys":
+
+```
+{
+  "connections": { ... },
+  "api_keys": {
+    "google": "XXXXXX",
+    "wolframalpha": "XXXXXX",
+    "lastfm": "XXXXXX",
+    "wunderground": "XXXXXX",
+    "rottentomatoes": "XXXXXX",
+    "yahoo": "XXXXXX",
+    "somethingawful": {"user": "XXXXXX", "password": "XXXXXX" },
+    "twitter":
+    {"consumer": "XXXXXX", 
+     "consumer_secret": "XXXXXX",
+     "access": "XXXXXX", 
+     "access_secret": "XXXXXX"},
+    "giphy": "XXXXXX"
+  },
+}
+```
