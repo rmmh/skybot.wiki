@@ -3,7 +3,7 @@
 
 > This documentation page needs to be improved. Contributions are welcomed.
 
-##Overview ##
+## Overview ##
 
 Skybot continually scans the `plugins/` directory for new or changed .py
 files. When it finds one, it runs it and examines each function to see whether
