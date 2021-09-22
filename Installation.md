@@ -3,7 +3,7 @@
 
 ## Requirements ##
 
-* Python 2.6 or 2.7
+* Python 2.7 or 3.7
 * Many of the plugins require [lxml](http://lxml.de/)
 
 
