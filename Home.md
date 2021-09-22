@@ -22,7 +22,7 @@ Skybot is a python IRC bot.
 
 ### Requirements ###
 
-Skybot runs on Python 2.6 and 2.7. Many of the plugins require
+Skybot runs on Python 2.7 and 3.7. Many of the plugins require
 [lxml](http://lxml.de/).
 
 
